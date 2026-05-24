@@ -1,0 +1,17 @@
+{
+  "name": "claudio",
+  "version": "1.0.0",
+  "description": "个人 AI 电台 - 像 DJ 那样播报的智能音乐播放器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "NeteaseCloudMusicApi": "^4.24.0",
+    "sql.js": "^1.11.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
